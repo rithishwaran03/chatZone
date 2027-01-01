@@ -1,2 +1,0 @@
-mpv v0.42.0 (GPL v2 or later), unmodified official build.
-Source and licence: https://github.com/mpv-player/mpv/tree/v0.42.0
