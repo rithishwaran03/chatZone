@@ -1,0 +1,4 @@
+mpv v0.42.0 (GPL v2 or later), unmodified official build.
+Source and licence: https://github.com/mpv-player/mpv/tree/v0.42.0
+yt-dlp (Unlicense): https://github.com/yt-dlp/yt-dlp
+Deno (MIT): https://github.com/denoland/deno
