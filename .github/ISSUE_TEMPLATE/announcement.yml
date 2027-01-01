@@ -1,0 +1,30 @@
+name: Announcement
+description: Publish a message that every chatZone shows to its users.
+title: "Announcement"
+labels: ["announcement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this form and press **Submit new issue** to publish.
+        Every chatZone shows it the next time NVDA starts (or when the user presses Refresh in Announcements).
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: What users will read. You can use more than one line. Required.
+      placeholder: Type your message here...
+    validations:
+      required: true
+  - type: input
+    id: button_name
+    attributes:
+      label: Button name
+      description: Optional. Leave empty and no button is shown.
+      placeholder: e.g. Open YouTube
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Optional. The web address the button opens.
+      placeholder: https://...
