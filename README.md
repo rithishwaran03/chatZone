@@ -3,6 +3,8 @@ this nvda addon provide to nvda users chat with other nvda users easyly. and mor
 
 ## Publish an announcement (for the developer) - no coding or JSON
 
+**Direct link:** [Publish an announcement](https://github.com/rithishwaran03/chatZone/issues/new?template=announcement.yml) (also: repository page -> **Issues** tab -> **New issue** -> **Announcement** -> **Get started**)
+
 Use the **Announcement form** on GitHub:
 
 1. Open https://github.com/rithishwaran03/chatZone/issues/new/choose
